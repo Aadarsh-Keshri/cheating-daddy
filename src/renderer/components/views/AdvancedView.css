@@ -1,0 +1,45 @@
+.advanced-view {
+    display: block;
+    padding: 12px;
+}
+
+.advanced-container {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.advanced-header h2 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.advanced-description {
+    font-size: 12px;
+    color: var(--description-color);
+}
+
+.advanced-content {
+    background: var(--card-background);
+    border: 1px solid var(--card-border);
+    border-radius: 6px;
+    padding: 16px;
+}
+
+.option-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.option-label {
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--text-color);
+}
+
+.option-description {
+    font-size: 12px;
+    color: var(--description-color);
+}

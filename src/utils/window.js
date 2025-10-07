@@ -1,4 +1,4 @@
-const { BrowserWindow, globalShortcut, ipcMain, screen } = require('electron');
+const { BrowserWindow, globalShortcut, ipcMain, screen, app } = require('electron');
 const path = require('node:path');
 const fs = require('node:fs');
 const os = require('os');
@@ -75,7 +75,15 @@ function createWindow(sendToRenderer, geminiSessionRef, randomNames = null) {
         mainWindow.setAlwaysOnTop(true, 'screen-saver', 1);
     }
 
-    mainWindow.loadFile(path.join(__dirname, '../index.html'));
+    // Load the webpack-built React app
+    // In packaged app: resources/app.asar/dist/index.html
+    // In development: dist/index.html from project root
+    const isDev = !app.isPackaged;
+    const distPath = isDev 
+        ? path.join(__dirname, '../../dist/index.html')
+        : path.join(process.resourcesPath, 'app.asar/dist/index.html');
+    
+    mainWindow.loadFile(distPath);
 
     // Set window title to random name if provided
     if (randomNames && randomNames.windowTitle) {

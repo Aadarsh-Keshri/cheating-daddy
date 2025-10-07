@@ -1,0 +1,130 @@
+.assistant-view {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    background: transparent;
+}
+
+.assistant-view.click-through {
+    pointer-events: none;
+}
+
+.assistant-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.status-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px;
+    background: var(--card-background);
+    border: 1px solid var(--card-border);
+    border-radius: 6px;
+    backdrop-filter: blur(10px);
+}
+
+.status-indicator {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--accent-color);
+}
+
+.status-dot.pulsing {
+    animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+    0%,
+    100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.4;
+    }
+}
+
+.status-text {
+    font-size: 12px;
+    color: var(--description-color);
+}
+
+.response-container {
+    flex: 1;
+    background: var(--card-background);
+    border: 1px solid var(--card-border);
+    border-radius: 6px;
+    padding: 16px;
+    overflow-y: auto;
+    backdrop-filter: blur(10px);
+}
+
+.response-text {
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--text-color);
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.response-text.fade-in {
+    animation: fadeInUp 0.3s ease;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.placeholder-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    gap: 8px;
+    color: var(--description-color);
+    text-align: center;
+}
+
+.placeholder-text p {
+    font-size: 16px;
+    font-weight: 500;
+    margin: 0;
+}
+
+.placeholder-text span {
+    font-size: 12px;
+    opacity: 0.7;
+}
+
+.response-navigation {
+    display: flex;
+    justify-content: center;
+    padding: 8px;
+}
+
+.response-counter {
+    font-size: 11px;
+    color: var(--description-color);
+    background: var(--button-background);
+    padding: 4px 12px;
+    border-radius: 12px;
+}

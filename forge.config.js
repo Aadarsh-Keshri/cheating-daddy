@@ -7,6 +7,14 @@ module.exports = {
         extraResource: ['./src/assets/SystemAudioDump'],
         name: 'Cheating Daddy',
         icon: 'src/assets/logo',
+        ignore: [
+            /^\/src\/renderer$/,
+            /^\/src\/components$/,
+            /^\/node_modules$/,
+            /^\/\.git/,
+            /^\/\.vscode/,
+            /^\/webpack\.config\.js$/,
+        ],
         // use `security find-identity -v -p codesigning` to find your identity
         // for macos signing
         // also fuck apple

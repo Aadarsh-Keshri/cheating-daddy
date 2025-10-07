@@ -1,0 +1,56 @@
+.history-view {
+    display: block;
+    padding: 12px;
+}
+
+.history-container {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.history-header h2 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.history-description {
+    font-size: 12px;
+    color: var(--description-color);
+}
+
+.history-content {
+    background: var(--card-background);
+    border: 1px solid var(--card-border);
+    border-radius: 6px;
+    padding: 32px;
+    min-height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.empty-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    color: var(--description-color);
+    text-align: center;
+}
+
+.empty-state svg {
+    opacity: 0.3;
+}
+
+.empty-state p {
+    font-size: 16px;
+    font-weight: 500;
+    margin: 0;
+}
+
+.empty-state span {
+    font-size: 12px;
+    opacity: 0.7;
+}

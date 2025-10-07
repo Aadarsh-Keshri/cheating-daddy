@@ -1,0 +1,61 @@
+.app-header {
+    background: var(--header-background);
+    border-bottom: 1px solid var(--border-color);
+    backdrop-filter: blur(20px);
+    -webkit-app-region: drag;
+    z-index: 1000;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--header-padding);
+    gap: var(--header-gap);
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: var(--header-gap);
+}
+
+.app-title {
+    font-size: var(--header-font-size);
+    font-weight: 600;
+    color: var(--text-color);
+}
+
+.header-actions {
+    display: flex;
+    gap: var(--header-gap);
+    -webkit-app-region: no-drag;
+}
+
+.icon-button {
+    background: transparent;
+    border: none;
+    color: var(--header-actions-color);
+    padding: var(--header-icon-padding);
+    border-radius: var(--border-radius);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.icon-button:hover {
+    background: var(--hover-background);
+    color: var(--text-color);
+}
+
+.close-button:hover {
+    background: rgba(255, 59, 48, 0.15);
+    color: #ff3b30;
+}
+
+.icon-button svg {
+    width: var(--icon-size);
+    height: var(--icon-size);
+}

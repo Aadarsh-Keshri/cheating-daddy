@@ -52,9 +52,44 @@ A real-time AI assistant that provides contextual help during video calls, inter
 - **Windows**: Loopback audio capture
 - **Linux**: Microphone input
 
+## Technology Stack
+
+- **Frontend**: React 18 with modern hooks
+- **Build System**: Webpack 5 + Babel
+- **Desktop Framework**: Electron 30
+- **AI Model**: Google Gemini 2.0 Flash Live
+- **Styling**: CSS Modules with CSS Variables
+
 ## Requirements
 
+- Node.js v16 or higher
 - Electron-compatible OS (macOS, Windows, Linux)
 - Gemini API key
 - Screen recording permissions
 - Microphone/audio permissions
+
+## Development
+
+```bash
+# Install dependencies
+npm install
+
+# Build React frontend (development)
+npm run build:renderer:dev
+
+# Start the app
+npm start
+
+# Build for production
+npm run build:renderer
+
+# Create installer
+npm run make
+```
+
+## Documentation
+
+- **[Quick Start Guide](QUICKSTART.md)** - Get up and running quickly
+- **[Architecture Overview](ARCHITECTURE.md)** - Understand the codebase structure
+- **[Migration Summary](MIGRATION_SUMMARY.md)** - Details about the React migration
+- **[React Migration Notes](REACT_MIGRATION.md)** - Technical migration details
